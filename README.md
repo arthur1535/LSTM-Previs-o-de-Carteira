@@ -1,1 +1,1 @@
-# LSTM-Previs-o-de-Carteira
+# LSTM-Previsão-de-Carteira
